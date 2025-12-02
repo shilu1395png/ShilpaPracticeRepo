@@ -1,0 +1,7 @@
+MAILTO="rjohnson"
+# ==============================================================
+# Background Script to keep THO testbeds running..
+# ==============================================================
+
+*/3 *   *    *     *     ( source /engtest/common/rc/group.bashrc && unityTho_regress.pl --config=/test_logs/builds/unity/fttest2/current/unityTho.conf ) >> /test_logs/cho/tho_regress_debug.txt 2>&1
+
